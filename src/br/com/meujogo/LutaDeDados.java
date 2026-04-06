@@ -27,15 +27,6 @@ public class LutaDeDados {
 		return "Jogador 1 causou "+danoJ2+" de dano. Jogador 2 causou "+danoJ1+" de dano";
 	}
 	
-	public String turnoSemDado(int danoJogador1, int danoJogador2) {
-		
-		this.jogador1Vida -= danoJogador2;
-		
-		this.jogador2Vida -= danoJogador1;
-		
-		return "Jogador 1 causou "+danoJogador2+" de dano. Jogador 2 causou "+danoJogador1+" de dano";
-	}
-	
 	public String verificarVencedor() {
 		if (this.jogador1Vida <= 0 && this.jogador2Vida > 0) {
 			return "Jogador 2 vence e jogador 1 perde";
